@@ -1,0 +1,1 @@
+var e=document.querySelector(`[data-excerpt]`),t=document.querySelector(`[data-excerpt-toggle]`);e&&t&&(t.addEventListener(`click`,()=>e.paused?e.play():e.pause()),e.addEventListener(`play`,()=>t.textContent=`Pause excerpt`),e.addEventListener(`pause`,()=>t.textContent=`Play silent excerpt`));

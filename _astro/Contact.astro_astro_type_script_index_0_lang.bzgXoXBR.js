@@ -1,0 +1,1 @@
+var e=document.querySelector(`[data-copy]`),t=document.querySelector(`[data-copy-status]`);e?.addEventListener(`click`,async()=>{try{await navigator.clipboard.writeText(e.dataset.copy??``),t&&(t.textContent=`Copied`)}catch{t&&(t.textContent=`Could not copy. Select the address above instead.`)}setTimeout(()=>t&&(t.textContent=``),4e3)});
